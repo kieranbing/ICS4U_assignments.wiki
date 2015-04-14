@@ -48,3 +48,4 @@ A good example of things that we can do are initiatives like the [<b>e-waste ini
 
 Initiatives like this one do a great deal to help keep technology environmentally sustainable.    
 
+<iframe frameborder="0" width="480" height="270" src="//www.dailymotion.com/embed/video/x1i32v0" allowfullscreen></iframe><br /><a href="http://www.dailymotion.com/video/x1i32v0_computer-disposal-ottawa_lifestyle" target="_blank">Computer Disposal Ottawa</a> <i>by <a href="http://www.dailymotion.com/capitaljunk" target="_blank">capitaljunk</a></i>
